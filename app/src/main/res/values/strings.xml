@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Vidyarthi-Bus</string>
+    <string name="select_route">Select your bus route</string>
+    <string name="crowd_meter">Crowd Meter</string>
+    <string name="report_status">Report Bus Status</string>
+    <string name="submit_report">I\'m on the bus — Submit Report</string>
+    <string name="shared_auto">Shared Auto Alternatives</string>
+    <string name="location_required">Location permission is required to prevent fake reports.</string>
+    <string name="no_recent_reports">No recent reports — be the first!</string>
+    <string name="report_success">✅ Report submitted! Crowd status updated.</string>
+    <string name="location_error">⚠️ Could not verify your location. Make sure GPS is on.</string>
+
+    <string-array name="crowd_status_labels">
+        <item>🟢 Empty — Seats Available</item>
+        <item>🟡 Seated — Few Seats Left</item>
+        <item>🔴 Full — No Seats</item>
+    </string-array>
+</resources>

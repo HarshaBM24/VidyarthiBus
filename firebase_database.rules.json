@@ -1,0 +1,25 @@
+{
+  "rules": {
+    "routes": {
+      ".read": true,
+      ".write": false
+    },
+    "route_status": {
+      ".read": true,
+      "$routeId": {
+        ".write": true
+      }
+    },
+    "reports": {
+      ".read": false,
+      "$routeId": {
+        ".write": true,
+        ".read": false
+      }
+    },
+    "shared_autos": {
+      ".read": true,
+      ".write": false
+    }
+  }
+}
